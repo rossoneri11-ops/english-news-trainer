@@ -1,0 +1,6 @@
+streamlit
+google-generativeai
+newspaper3k
+gTTS
+lxml_html_clean
+lxml[html_clean]
